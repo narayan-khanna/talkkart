@@ -1,0 +1,32 @@
+# FastAPI core
+fastapi
+uvicorn[standard]
+
+# DB and ORM
+SQLAlchemy
+asyncpg
+alembic
+sqlalchemy
+
+# Authentication
+passlib[bcrypt]
+python-jose[cryptography]
+
+# Pydantic for schema validation
+pydantic
+pydantic-settings
+pydantic[email]
+
+# Logging
+structlog
+
+# Dotenv for environment configs
+python-dotenv
+
+# Optional for observability / metrics
+prometheus-fastapi-instrumentator
+
+# Optional for tracing
+opentelemetry-api
+opentelemetry-sdk
+opentelemetry-instrumentation-fastapi

@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+asyncpg         # PostgreSQL async driver
+alembic          # DB migrations
+
+pydantic          # Schema validation
+pydantic-settings # Env config
+httpx            # For async API calls (e.g., Product service)
+loguru            # Logging
+python-dotenv     # .env support
+
+# Optional for observability / tracing
+prometheus-fastapi-instrumentator
+sentry-sdk
+

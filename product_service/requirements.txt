@@ -1,0 +1,34 @@
+# Core framework
+fastapi
+uvicorn
+
+# Async DB
+sqlalchemy
+asyncpg
+alembic
+
+# Pydantic for settings and schemas
+pydantic
+pydantic-settings
+
+# Logging
+loguru
+
+# Python-dotenv (optional)
+python-dotenv
+
+# Typing and linting (optional for dev)
+mypy
+black
+isort
+
+# Testing
+httpx
+pytest
+pytest-asyncio
+psycopg2
+
+qdrant-client
+langchain
+langchain-qdrant
+sentence-transformers

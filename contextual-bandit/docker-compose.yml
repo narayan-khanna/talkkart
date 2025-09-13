@@ -1,0 +1,12 @@
+version: '3.8'
+services:
+  contextual-bandit:
+    build: .
+    container_name: contextual-bandit
+    ports:
+      - "8000:80"
+    environment:
+      - ENV=development
+    volumes:
+      - ./app:/app/app
+      - ./.env:/app/.env
